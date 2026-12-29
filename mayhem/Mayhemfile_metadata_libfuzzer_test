@@ -1,0 +1,9 @@
+project: savantenvs/flutter_soloud
+target: metadata_libfuzzer_test
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/metadata_libfuzzer_test/testsuite
+cmds:
+  - cmd: /mayhem/metadata_libfuzzer_test
+    libfuzzer: true
+    timeout: 30

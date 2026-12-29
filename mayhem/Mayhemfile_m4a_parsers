@@ -1,0 +1,9 @@
+project: savantenvs/flutter_soloud
+target: m4a_parsers
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/m4a_parsers/testsuite
+cmds:
+  - cmd: /mayhem/m4a_parsers
+    libfuzzer: true
+    timeout: 30
